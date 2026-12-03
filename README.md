@@ -15,7 +15,7 @@
 <samp>
 <a href="https://github.com/tommyb3ll/FlowCE">flowce</a> ·
 <a href="https://github.com/tommyb3ll/undertaleCalc-builds">soulce</a> ·
-<a href="https://github.com/tommyb3ll/CEmu">cemu</a>
+<a href="https://github.com/CE-Programming/CEmu">cemu</a>
 </samp>
 
 </div>
